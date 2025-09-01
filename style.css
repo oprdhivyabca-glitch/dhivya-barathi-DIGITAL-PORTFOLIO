@@ -1,0 +1,107 @@
+/* Google Fonts */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  scroll-behavior: smooth;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  font-family: 'Raleway', sans-serif;
+}
+
+header h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+header .bio {
+  font-size: 1.3em;
+  margin-top: 10px;
+}
+
+.scroll-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: white;
+  color: #2575fc;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.scroll-btn:hover {
+  background: #e0e0e0;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #2575fc;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill-bar {
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.progress {
+  height: 100%;
+  background: #2575fc;
+  animation: grow 2s ease-out;
+}
+
+/* Contact */
+#contact a {
+  color: #2575fc;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Animations */
+@keyframes grow {
+  from {
+    width: 0;
+  }
+  to {
+    width: inherit;
+  }
+}
